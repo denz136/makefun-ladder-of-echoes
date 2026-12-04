@@ -1,4 +1,4 @@
-// Ladder of Echoes — an entry for the make.fun word-game bounty
+// Ladder of Echoes — the entry program for the make.fun word-game bounty
 // u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01 (Node 22, standard library only).
 // The game is the game/ folder: plain static files a desktop browser loads offline (index.html
 // and its ES modules, no library and no network request). This program hands it in: it copies
