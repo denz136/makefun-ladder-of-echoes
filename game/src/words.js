@@ -1,13 +1,13 @@
 // The word lists, loaded once from the plain text files under game/data/ (one lowercase word per
-// line): `answers` is the rank-ordered list of common five-letter words, `all` the whole
-// dictionary of five-letter words the judge accepts as a rung.
+// whitespace-separated run): `answers` is the rank-ordered list of common five-letter words,
+// `all` the whole dictionary of five-letter words the judge accepts as a rung.
 
 export const WORD_LENGTH = 5;
 
 export async function loadWords() {
   const [rankedText, allText] = await Promise.all([fetchText('data/answers-ranked.txt'), fetchText('data/answers.txt')]);
-  const ranked = rankedText.split('\n').filter((w) => w.length === WORD_LENGTH);
-  const dictionary = new Set(allText.split('\n').filter((w) => w.length === WORD_LENGTH));
+  const ranked = rankedText.trim().split(/\s+/).filter((w) => w.length === WORD_LENGTH);
+  const dictionary = new Set(allText.trim().split(/\s+/).filter((w) => w.length === WORD_LENGTH));
   for (const w of ranked) dictionary.add(w);
   return { ranked, dictionary };
 }
