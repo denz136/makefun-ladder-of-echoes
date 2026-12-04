@@ -24,5 +24,5 @@ export const PALETTE = {
 
 export const FONT = 'system-ui, -apple-system, "Segoe UI", sans-serif';
 
-/** localStorage key for the best height ever reached (this browser only). */
+/** localStorage key for the best height ever reached, in this browser only. */
 export const BEST_KEY = 'ladder-of-echoes-best';
